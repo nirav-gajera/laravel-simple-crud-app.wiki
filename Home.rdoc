@@ -1,0 +1,11 @@
+Welcome to the laravel-simple-crud-app wiki!
+
+step-1 update your composer
+      -composer up
+
+step-2 create and Migrate database
+      -edit .env file ,ex: DATABASE_NAME=#your db name 
+      - php artisan migrate
+
+step-3 run application
+     - php artisan serve
